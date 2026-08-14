@@ -6,12 +6,12 @@ public class Order {
     private String customerName;
     private String productName;
     private int quantity;
-    private double price;
+    private int price;
 
     public Order() {
     }
 
-    public Order(Long id, String customerName, String productName, int quantity, double price) {
+    public Order(Long id, String customerName, String productName, int quantity, int price) {
         this.id = id;
         this.customerName = customerName;
         this.productName = productName;
@@ -51,11 +51,11 @@ public class Order {
         this.quantity = quantity;
     }
 
-    public double getPrice() {
+    public int getPrice() {
         return price;
     }
 
-    public void setPrice(double price) {
+    public void setPrice(int price) {
         this.price = price;
     }
 }
